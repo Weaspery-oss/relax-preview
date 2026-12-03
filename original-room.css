@@ -1,0 +1,154 @@
+/* Preserve the original photo-mode composition at both breakpoints. */
+body .hero.original-room-live .hero-photo{visibility:visible!important;opacity:1!important;filter:none!important;display:block!important;pointer-events:none}
+body .hero.original-room-live .hero-view-controls,body .hero.original-room-live .hero-view-hint,body .hero.original-room-live .winter-view-mode,body .hero.original-room-live .winter-hero-360{display:none!important}
+
+
+
+body .hero.original-room-live #heroSofaStage .hero-sofa-canvas{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;transform:none!important;animation:none!important;filter:drop-shadow(0 10px 12px #080c07a0);cursor:grab;touch-action:pan-y;outline-offset:-5px}
+body .hero.original-room-live #heroSofaStage .hero-sofa-canvas:active{cursor:grabbing}
+body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{display:grid!important;z-index:5;top:6%!important;bottom:auto!important;right:5%!important;left:auto!important;min-width:0;background:#071b13df;backdrop-filter:blur(8px);border-color:#d8b27b8c}
+body .hero.original-room-live .hero-copy{z-index:4}
+/* Retain the seasonal decoration, but keep the photo and copy unobstructed. */
+body .holiday-frame .holiday-corner.tr{opacity:.9!important}
+body .holiday-frame .holiday-corner.tl{opacity:.8!important}
+@media(max-width:760px){
+
+ body .hero.original-room-live #heroSofaStage .hero-sofa-canvas{filter:drop-shadow(0 5px 6px #0008)}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{position:absolute!important;grid-area:auto!important;inset:auto!important;top:calc(var(--m16-visual-height)*.83)!important;right:3%!important;display:flex!important;align-items:center;min-height:0!important;padding:4px 6px;border-radius:99px;gap:0;max-width:45%;}
+ body .hero.original-room-live .winter-hero-swatches>span{display:none}
+ body .hero.original-room-live .winter-hero-swatches>div{gap:5px}
+ body .hero.original-room-live .winter-hero-swatches button{width:18px;height:18px;min-width:18px}
+ body .hero.original-room-live .hero-copy>p{position:relative;z-index:4}
+}
+@media(prefers-reduced-motion:reduce){body .hero.original-room-live *{transition:none!important}}
+/* The original room remains intact; soften only the region occupied by the live model. */
+
+@media(min-width:761px){
+
+}
+@media(max-width:760px){
+
+
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{width:auto!important;max-width:none;top:calc(var(--m16-visual-height)*.89)!important;right:4%!important;background:#071b13ca;padding:3px 6px}
+}
+
+/* Restored pedestal ring under the 3D sofa. */
+
+
+
+
+/* Hero position: the red mark at the right side of the original Christmas room. */
+body .hero.original-room-live #heroSofaStage{display:none!important}
+body .hero.original-room-live.hero-has-live-model #heroSofaStage{
+ display:block!important;visibility:visible!important;pointer-events:auto!important;position:absolute!important;
+ isolation:isolate;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important;
+ overflow:visible!important;z-index:3;aspect-ratio:auto!important;margin:0!important;align-self:auto!important;grid-area:auto!important;
+ inset:auto!important;left:72%!important;top:30.5%!important;width:27.5%!important;height:42%!important;
+}
+body .hero.original-room-live.hero-has-live-model #heroSofaStage::before{display:none!important;content:none!important}
+body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring{
+ display:block!important;visibility:visible!important;position:absolute!important;z-index:1!important;pointer-events:none!important;
+ left:10%!important;right:10%!important;bottom:9%!important;width:auto!important;height:16%!important;
+ border-radius:50%!important;border:1.5px solid #ffdc9e!important;
+ background:radial-gradient(ellipse at center,#17130848 0%,#aa74311a 55%,transparent 76%)!important;
+ box-shadow:0 0 7px #ffbc64,0 0 18px #eaa64f85,inset 0 0 9px #f4bc6b60!important;
+}
+body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring i{
+ display:block!important;position:absolute!important;right:13%!important;bottom:5%!important;
+ width:5px!important;height:5px!important;border-radius:50%!important;background:#fff0c8!important;
+ box-shadow:0 0 8px 3px #ffd288,0 0 16px #f4ac59!important;
+}
+@media (min-width:761px) and (max-width:1050px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{left:69%!important;width:30%!important;top:32%!important;height:40%!important}
+}
+@media (max-width:760px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{left:33%!important;width:62%!important;top:calc(var(--m16-visual-height)*.55)!important;height:calc(var(--m16-visual-height)*.32)!important}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring{left:13%!important;right:13%!important;bottom:9%!important;height:15%!important;box-shadow:0 0 5px #ffbc64,0 0 12px #eaa64f80!important}
+}
+
+/* Balanced hero: real photo centered, independent live model at the right. */
+@media (min-width:761px){
+ body .hero.original-room-live{--room-hero-height:clamp(385px,32vw,570px);height:var(--room-hero-height)!important;min-height:var(--room-hero-height)!important}
+ body .hero.original-room-live .hero-photo{inset:0!important;width:100%!important;height:100%!important;background-size:auto 100%!important;background-position:calc(50vw - var(--room-hero-height)*1.24) center!important;background-repeat:no-repeat!important;transform:none!important;mask-image:none!important;-webkit-mask-image:none!important}
+ body .hero.original-room-live .hero-shade{background:linear-gradient(90deg,#091a10 0%,#091a10f7 15%,#091a10e0 24%,#091a1080 32%,#091a1000 43%,#091a1000 78%,#091a1029 88%,#091a1059 100%),linear-gradient(0deg,#0b2015 0%,#0b20152b 7%,transparent 23%)!important}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{left:auto!important;right:3.6%!important;top:38%!important;width:18%!important;height:39%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{right:3.6%!important;top:12%!important;width:18%!important;min-width:0!important;padding:10px 9px!important;justify-items:center;gap:6px;border-radius:14px}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>div{justify-content:center;gap:7px}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring{left:5%!important;right:5%!important;bottom:9%!important;height:16%!important}
+}
+@media (min-width:761px) and (max-width:1050px){
+ body .hero.original-room-live .hero-photo{background-size:auto 86%!important;background-position:calc(50vw - var(--room-hero-height)*1.24*.86) center!important;mask-image:linear-gradient(180deg,transparent 5%,#000 13%,#000 87%,transparent 95%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 13%,#000 87%,transparent 95%)!important}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{right:2%!important;width:19%!important;top:42%!important;height:34%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{right:2%!important;width:19%!important;padding:7px 5px!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>div{gap:4px}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches button{width:clamp(17px,2.2vw,24px);height:clamp(17px,2.2vw,24px);min-width:0}
+}
+@media(max-width:760px){
+ /* Keep the original full-width photo and CTA. The 3D preview has its own compact row. */
+ body .hero.original-room-live.hero-has-live-model{--room-preview-height:clamp(92px,27vw,148px);grid-template-areas:'eyebrow' 'title' 'description' 'visual' 'cta' 'showcase';grid-template-rows:auto auto auto minmax(0,1fr) auto var(--room-preview-height);min-height:calc(var(--m16-visual-height) + 52px + var(--room-preview-height) + 8px)!important}
+ body .hero.original-room-live.hero-has-live-model .hero-shade{height:calc(var(--m16-visual-height) + 52px)!important}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{position:relative!important;grid-area:showcase!important;inset:auto!important;left:auto!important;top:auto!important;width:53%!important;height:100%!important;justify-self:end!important;align-self:stretch!important;margin:0 12px 0 0!important}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring{left:10%!important;right:10%!important;bottom:9%!important;height:15%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{grid-area:showcase!important;position:relative!important;inset:auto!important;top:auto!important;right:auto!important;left:auto!important;bottom:auto!important;justify-self:start!important;align-self:center!important;display:grid!important;gap:7px!important;width:40%!important;min-width:0!important;max-width:none!important;margin:0 0 0 16px!important;padding:9px 10px!important;border-radius:12px;background:#0b2117!important;box-shadow:none!important;border-color:#ad8b5366}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>span{display:block;font-size:10px;line-height:1.25;max-width:none}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>div{justify-content:flex-start;gap:5px}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches button{width:clamp(16px,4.6vw,24px);height:clamp(16px,4.6vw,24px);min-width:0}
+}
+
+/* Larger independent showroom; the floor ring uses the live 3D camera projection. */
+body .hero.original-room-live.hero-has-live-model #heroSofaStage .hero-sofa-ring{
+ inset:0!important;width:100%!important;height:100%!important;display:block!important;
+ border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;
+ overflow:visible!important;animation:none!important;pointer-events:none!important;
+}
+body .hero.original-room-live #heroSofaStage .hero-sofa-ring>svg{
+ display:block;width:100%;height:100%;overflow:visible;fill:none;stroke:none;pointer-events:none;
+}
+body .hero.original-room-live #heroSofaStage .hero-sofa-ring .live-ring-outline{
+ stroke:#f9cb8b;stroke-width:1.55;vector-effect:non-scaling-stroke;stroke-linecap:round;
+ filter:drop-shadow(0 0 2px #ffcf89) drop-shadow(0 0 5px #e6a755a8);
+}
+body .hero.original-room-live #heroSofaStage .hero-sofa-ring .live-ring-highlight{
+ stroke:#fff0c4;stroke-width:2.1;stroke-linecap:round;vector-effect:non-scaling-stroke;
+ filter:drop-shadow(0 0 4px #ffcc78);
+}
+body .hero.original-room-live #heroSofaStage .hero-sofa-ring .live-ring-marker{
+ fill:#fff1ce;stroke:none;filter:drop-shadow(0 0 3px #ffd284) drop-shadow(0 0 5px #ffac4f);
+}
+@media(min-width:1051px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{right:1.5%!important;top:31%!important;width:22%!important;height:49%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{right:1.5%!important;width:22%!important}
+}
+@media(min-width:761px) and (max-width:1050px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{right:1%!important;top:35%!important;width:21%!important;height:43%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{right:1%!important;width:21%!important}
+}
+@media(max-width:760px){
+ body .hero.original-room-live.hero-has-live-model{--room-preview-height:clamp(115px,35vw,180px)}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{width:58%!important;margin-right:5px!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{width:36%!important;margin-left:12px!important;padding-inline:7px!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>div{gap:4px}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches button{width:clamp(15px,4.4vw,24px);height:clamp(15px,4.4vw,24px)}
+}
+/* Larger model with a balanced, independent presentation at the right. */
+@media(min-width:1051px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{right:1%!important;top:24%!important;width:32%!important;height:67%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{right:2%!important;width:26%!important;top:8%!important}
+}
+@media(min-width:761px) and (max-width:1050px){
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{right:1%!important;top:30%!important;width:31%!important;height:60%!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{width:26%!important;right:2%!important}
+}
+@media(max-width:760px){
+ body .hero.original-room-live.hero-has-live-model{--room-preview-height:clamp(170px,49vw,235px)}
+ body .hero.original-room-live.hero-has-live-model #heroSofaStage{width:65%!important;margin-right:0!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{width:31%!important;margin-left:10px!important;padding-inline:5px!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>div{flex-wrap:wrap;gap:6px}
+}
+/* Compact fabric selector directly beside the enlarged live sofa. */
+@media(min-width:761px){
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches{top:25%!important;right:3%!important;width:auto!important;min-width:195px!important;padding:10px 16px!important;border-radius:18px!important;gap:9px!important;background:linear-gradient(135deg,#203829e8,#07180fe8)!important;border:1px solid #d9b77c99!important;box-shadow:inset 0 1px 0 #fff3c723,0 8px 24px #0005!important}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches>span{font-size:11px!important;letter-spacing:.02em;color:#f3dfb9}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches button{width:28px!important;height:28px!important;min-width:28px;transition:transform .2s,box-shadow .2s}
+ body .hero.original-room-live.hero-has-live-model .winter-hero-swatches button:hover{transform:translateY(-2px)}
+}

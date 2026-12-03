@@ -1,0 +1,184 @@
+/* Final interface refinements, shared by desktop and mobile. */
+.holiday-frame .holiday-ornament{display:none!important}
+.ui-production .new-benefits{width:var(--viewport-width,100%);max-width:none;margin-inline:calc((100% - var(--viewport-width,100%))/2);padding-inline:max(24px,calc((var(--viewport-width,100%) - 1200px)/2));border-radius:0}
+#catalogDetail .catalog10-thumbs [data-v10-angle]:not([data-v10-angle=photo]),
+#catalogDetail .catalog10-tools [data-v10-tool]:not([data-v10-tool=model]),
+#catalogDetail #catalogDegrees,#catalogDetail .catalog10-ring,
+#catalogDetail .catalog10-exit{display:none!important}
+.ui-arrow{display:inline-block;width:19px;height:19px;vertical-align:middle;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;transition:transform 180ms ease}
+.ui-arrow-left{transform:rotate(180deg)}
+@media(hover:hover) and (pointer:fine){button:hover>.ui-arrow:not(.ui-arrow-left),a:hover>.ui-arrow:not(.ui-arrow-left){transform:translateX(3px)}button:hover>.ui-arrow-left,a:hover>.ui-arrow-left{transform:translateX(-3px) rotate(180deg)}.price-row .round:hover,.winter-product-arrow:hover{box-shadow:0 0 15px #e6b27866}}
+@media(prefers-reduced-motion:reduce){.ui-arrow{transition:none!important}button:hover>.ui-arrow:not(.ui-arrow-left),a:hover>.ui-arrow:not(.ui-arrow-left){transform:none}button:hover>.ui-arrow-left,a:hover>.ui-arrow-left{transform:rotate(180deg)}}
+.hero .hero-photo{background-image:url('assets/hero-festive-sofa-v3.webp')!important;image-rendering:auto}
+.hero:not(.winter-hero-photo-mode) .hero-photo{filter:brightness(1) blur(0)!important}
+/* The hero ground ring is rendered inside the 3D scene, under the actual feet. */
+#heroSofaStage .hero-sofa-ring,#heroSofaStage .hero-sofa-halo{display:none!important}
+#heroSofaStage .hero-sofa-ring{left:1%;right:1%;width:auto;height:8%;bottom:16%;border-radius:50%}
+.hero .hotspot{display:none!important}
+#heroSofaStage .hero-sofa-canvas{top:5%!important;animation:none!important;transform:none!important;will-change:auto}
+.hero .winter-view-mode{display:none!important}
+.hero:not(.winter-hero-photo-mode) .hero-photo{filter:brightness(1) blur(0)!important;opacity:1!important}
+.hero:not(.winter-hero-photo-mode) .hero-sofa-stage:before{background:radial-gradient(ellipse at 50% 62%,#09190f85,#0c1a1350 50%,transparent 77%)!important}
+.hero:not(.winter-hero-photo-mode) .hero-shade{background:linear-gradient(90deg,#06130cfa 0%,#0b1c12db 26%,#10211755 47%,transparent 77%),linear-gradient(0deg,#0b2015c9,transparent 30%)!important}
+.live-mini .mini-orbit{display:none!important}
+.live-mini .mini-halo{background:radial-gradient(ellipse,#0009 0%,#0005 35%,transparent 70%)!important;filter:blur(7px);bottom:20%;height:13%;left:17%;right:17%;box-shadow:none!important;border:0!important}
+@media(max-width:760px){.hero:not(.winter-hero-photo-mode) .hero-shade{background:linear-gradient(180deg,#08180ff5 0%,#08180fe0 30%,#0c201655 50%,transparent 70%,#08190fd9 100%)!important}}
+#nav a:has(.nav-chevron){display:inline-flex;align-items:center;gap:8px}
+#nav .nav-chevron{display:inline-block;width:6px;height:6px;border:0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.9;flex:none}
+.catalog10-categories .category-pill.selected svg,.catalog10-categories .category-pill[aria-pressed=true] svg{color:#ffe0a6!important;stroke:currentColor!important;fill:none!important;opacity:1!important;filter:drop-shadow(0 0 5px #f4bb6960)}
+.catalog10-dual:before{background:#ffffff0b!important;border:1px solid #d5b48a24;height:4px;box-shadow:none!important}
+.catalog10-dual:after{content:'';position:absolute;left:var(--range-start,0%);right:calc(100% - var(--range-end,100%));height:3px;border-radius:4px;background:linear-gradient(90deg,#d9ac75,#ffe0af);box-shadow:0 0 7px #ffd19d88;pointer-events:none}
+.catalog10-dual input[type=range]{z-index:2;height:22px}
+.catalog10-dual input[type=range]::-webkit-slider-runnable-track{background:transparent;border:0}
+.catalog10-dual input[type=range]::-moz-range-track,.catalog10-dual input[type=range]::-moz-range-progress{background:transparent;border:0}
+.live-mini .mini-orbit{left:12%;right:12%;bottom:22%;height:13%;border:1px solid #f1c58a9e;box-shadow:0 0 10px #e5b16a4d,inset 0 0 7px #e5b16a20}
+.live-mini .mini-halo{bottom:19%;left:10%;right:10%;height:16%}
+.map-bottom>a.gold,#contactForm>button.gold{position:relative;isolation:isolate;border:1px solid #ffdc9fc9;background:linear-gradient(180deg,#9a3946,#6b1b2b 55%,#48131e);color:#fff3dc;box-shadow:inset 0 1px 2px #fff0c47a,0 0 0 1px #e6b9751c,0 0 17px #e7ae6652,0 5px 20px #0005;text-shadow:0 1px 3px #260b0e;transition:box-shadow 180ms ease,background 180ms ease,transform 120ms ease}
+.map-bottom>a.gold:focus-visible,#contactForm>button.gold:focus-visible{outline:2px solid #ffe4b9;outline-offset:5px}
+@media(hover:hover){.map-bottom>a.gold:hover,#contactForm>button.gold:hover{background:linear-gradient(180deg,#b24855,#812237 60%,#591828);box-shadow:inset 0 1px 3px #fff0c490,0 0 25px #efbb6c85,0 7px 22px #0005;transform:translateY(-1px)}}
+.map-bottom>a.gold:active,#contactForm>button.gold:active{transform:translateY(1px)}
+@media(prefers-reduced-motion:reduce){.map-bottom>a.gold,#contactForm>button.gold{transition:none}}
+.real-showcase{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.85fr);gap:28px;margin:24px 0 40px}.real-gallery{min-width:0}.real-main-photo{display:block;width:100%;height:480px;object-fit:contain;background:#f5f2ec;border:1px solid #776745;border-radius:20px}.real-thumbnails{display:flex;gap:10px;overflow:auto;padding:12px 0}.real-thumbnails button{flex:0 0 90px;height:70px;padding:3px;border:1px solid #6c624a;border-radius:10px;background:#f5f2ec}.real-thumbnails button[aria-pressed=true]{border-color:#f3cb8d;box-shadow:0 0 12px #eac18366}.real-thumbnails img{width:100%;height:100%;object-fit:contain}.real-variant-label{display:grid;gap:10px;margin:20px 0}.real-variant-label select{width:100%;padding:12px;background:#14251b;color:#f2dec1;border:1px solid #84704a;border-radius:9px}.real-showcase .catalog10-info p{white-space:pre-line;line-height:1.65}.real-showcase .catalog10-spec div{display:flex;gap:16px;justify-content:space-between}.real-showcase .catalog10-spec b{text-align:right}.real-showcase .text-btn{display:block;margin-top:18px}.real-showcase #realOrder{margin-top:20px}#productGrid .price-row{justify-content:space-between}#filters details[hidden]{display:none!important}@media(max-width:760px){.real-showcase{grid-template-columns:1fr;gap:12px}.real-main-photo{height:300px}.real-showcase .catalog10-info{padding:20px}.real-showcase .catalog10-spec div{font-size:13px}}
+/* Consistent real-product previews on the homepage. */
+#winterFeaturedTrack>.product-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid #c39b676d;border-radius:15px;background:linear-gradient(145deg,#17271c,#09170f);scroll-snap-align:start}
+#winterFeaturedTrack .product-photo{display:block;position:relative;width:100%;height:auto;aspect-ratio:1.65;overflow:hidden;background:#10251a;flex:none}
+#winterFeaturedTrack .product-photo img{display:block;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:center;transition:transform .3s ease}
+#winterFeaturedTrack .product-photo:hover img{transform:scale(1.025)}
+#winterFeaturedTrack .product-copy{padding:13px;display:flex;flex-direction:column;flex:1;min-width:0}
+#winterFeaturedTrack .product-copy h3{font-size:17px;font-weight:500;margin:0 0 7px;overflow-wrap:anywhere}
+#winterFeaturedTrack .product-copy p{font-size:12px;line-height:1.45;margin:0 0 12px;color:#dacbb8;min-height:35px}
+#winterFeaturedTrack .price-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+#winterFeaturedTrack .price-row strong{font-size:15px;color:#f4d099}
+#winterFeaturedTrack .round{display:flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;height:34px}
+
+@media(prefers-reduced-motion:reduce){#winterFeaturedTrack .product-photo img{transition:none}}
+/* Color selection beside the model, replacing the rotation toolbar. */
+#heroSofaStage .hero-view-controls{display:none!important}
+.hero .winter-hero-swatches{top:auto!important;bottom:8%!important;right:6%!important;min-width:0;width:auto;padding:8px 11px;border-radius:15px}
+.hero .winter-hero-swatches>span{font-size:10px}
+.hero .winter-hero-swatches>div{gap:8px}
+.hero .winter-hero-swatches button{width:25px;height:25px}
+.hero .hero-view-hint{bottom:0!important}
+@media(max-width:760px){.hero .winter-hero-swatches{bottom:5%!important;right:4%!important;padding:7px 9px}.hero .winter-hero-swatches button{width:24px;height:24px}}
+.hero .winter-view-mode{display:none!important}
+
+/* Full-bleed catalog cards. The original photo gallery is intentionally untouched. */
+#productGrid .product-photo,
+.catalog10-related .product-photo,
+#winterFeaturedTrack .product-photo,
+.m15-home-card .m15-card-image {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #10251a !important;
+}
+#productGrid .product-photo img,
+.catalog10-related .product-photo img,
+#winterFeaturedTrack .product-photo img,
+.m15-home-card .m15-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+  object-position: center;
+  background: transparent !important;
+}
+/* The festive images use a 3:2 landscape crop. Keep the sofa fully visible. */
+#productGrid .product-photo,
+.catalog10-related .product-photo {
+  aspect-ratio: 3 / 2;
+  height: auto;
+}
+@media(max-width:760px) {
+  .m15-home-card .m15-card-image { aspect-ratio: 3 / 2; }
+}
+/* Align the expansion action with the fabric swatches. */
+.feature.configurator>.expand{right:12px!important;top:13px!important;width:28px;height:28px;display:grid;place-items:center;border:1px solid #d9b77b70;border-radius:8px;background:#10251bd9;color:#f7d99e}
+.feature.configurator>.swatches{right:12px!important;top:55px!important}
+@media(min-width:1101px){body .header #menuBtn{display:none!important}}
+.category-strip .category-pill{display:flex;align-items:center;justify-content:center;gap:9px}
+.category-strip .category-icon{width:23px;height:23px;flex:0 0 23px;color:#e8c48d;filter:drop-shadow(0 0 4px #e6b96e25)}
+.category-strip .selected .category-icon{color:#fff0c9;filter:drop-shadow(0 0 5px #ffcf7a66)}
+
+body .holiday-frame .holiday-ornament{display:block!important;visibility:visible!important}
+html body .holiday-frame .holiday-corner.tl,html body .holiday-frame .holiday-corner.tr{display:block!important;width:clamp(86px,7.2vw,115px)!important;filter:brightness(1.18) saturate(1.12) drop-shadow(0 4px 9px #0009)!important;animation:fir-breathe 8s ease-in-out infinite alternate;transform-origin:0 0}
+html body .holiday-frame .holiday-corner.tl{left:-32px!important;opacity:.92!important}
+html body .holiday-frame .holiday-corner.tr{right:-31px!important;opacity:.94!important;transform-origin:100% 0;animation-delay:-4s}
+html body .holiday-frame .holiday-corner.bl,html body .holiday-frame .holiday-corner.br{display:block!important;width:clamp(66px,5.5vw,86px)!important;filter:brightness(1.12) drop-shadow(0 3px 7px #0008)!important}
+html body .holiday-frame .holiday-corner.bl{left:-26px!important;opacity:.82!important}
+html body .holiday-frame .holiday-corner.br{right:-26px!important;opacity:.85!important}
+.holiday-frame .holiday-ornament.right:after{content:'';position:absolute;right:-39px;top:68px;width:87px;height:138px;background:url('assets/holiday13-tr.webp') center/100% 100% no-repeat;transform:rotate(11deg);transform-origin:100% 0;filter:brightness(1.08) drop-shadow(-3px 4px 5px #0007);pointer-events:none}
+.holiday-corner.tl:after,.holiday-corner.tr:after{content:'';position:absolute;left:27%;top:24%;width:5px;height:5px;border-radius:50%;background:#fff0bb;box-shadow:0 0 7px 3px #ffc77780,11px 48px 5px 1px #ffd27d99,-7px 103px 7px 2px #ffcc6d80;animation:fir-lights 3.8s ease-in-out infinite alternate}
+.holiday-corner.tr:after{left:auto;right:25%;animation-delay:-1.9s}
+@keyframes fir-breathe{from{transform:rotate(-.65deg) translateX(-2px)}to{transform:rotate(.65deg) translateX(1px)}}
+@keyframes fir-lights{from{opacity:.45}to{opacity:1}}
+.holiday-snow-off .holiday-frame .holiday-corner,.holiday-snow-off .holiday-corner:after{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){body .holiday-frame .holiday-corner:after{animation:none}}
+@media(max-width:760px){body .holiday-frame .holiday-ornament{width:27px;height:34px;opacity:.75}body .holiday-frame .holiday-ornament.left{left:5px}body .holiday-frame .holiday-ornament.right{right:5px}html body .holiday-frame .holiday-corner.tl{left:-19px!important;width:52px!important}html body .holiday-frame .holiday-corner.tr{right:-19px!important;width:52px!important}html body .holiday-frame .holiday-corner.bl{left:-18px!important;width:45px!important}html body .holiday-frame .holiday-corner.br{right:-18px!important;width:45px!important}.holiday-frame .holiday-ornament.right:after{right:-28px;top:48px;width:53px;height:90px}}
+
+/* Let the lower decorations rise naturally from the viewport edges. */
+html body .holiday-frame .holiday-corner.bl,
+html body .holiday-frame .holiday-corner.br {
+  width: clamp(94px, 10vw, 156px) !important;
+  opacity: .94 !important;
+  bottom: -9px;
+}
+html body .holiday-frame .holiday-corner.bl {
+  left: -12px !important;
+  mask-image: linear-gradient(120deg, #000 43%, transparent 73%);
+}
+html body .holiday-frame .holiday-corner.br {
+  right: -12px !important;
+  mask-image: linear-gradient(222deg, #000 38%, transparent 71%);
+}
+@media (min-width: 761px) {
+  body .holiday-frame .holiday-ornament { width: clamp(46px, 4vw, 61px); height: clamp(52px, 4.4vw, 67px); }
+  .holiday-frame .holiday-ornament.right::after { width: 102px; height: 145px; right: -45px; top: calc(100% + 8px); }
+}
+@media (max-width: 760px) {
+  html body .holiday-frame .holiday-corner.bl,
+  html body .holiday-frame .holiday-corner.br { width: 57px !important; bottom: -6px; }
+}
+
+/* Shared decoration layout on every page. The branch and pendant move independently. */
+body .holiday-frame {
+  --right-pendant-top: clamp(265px, 39vh, 338px);
+  --side-branch-height: 145px;
+}
+body .holiday-frame .holiday-ornament.left {
+  top: clamp(210px, 34vh, 290px);
+}
+body .holiday-frame .holiday-ornament.right {
+  top: var(--right-pendant-top);
+}
+body .holiday-frame .holiday-ornament.right::after { content: none; }
+body .holiday-frame .holiday-side-branch {
+  position: absolute;
+  top: calc(var(--right-pendant-top) - var(--side-branch-height) + 10px);
+  right: -17px;
+  width: 102px;
+  height: var(--side-branch-height);
+  background: url('assets/holiday13-tr.webp') center / 100% 100% no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #000 45%);
+  filter: brightness(1.08) drop-shadow(-3px 4px 5px #0007);
+}
+html body .holiday-frame .holiday-corner.br {
+  width: clamp(115px, 12vw, 175px) !important;
+  right: -5px !important;
+  bottom: -3px;
+  opacity: 1 !important;
+  mask-image: linear-gradient(227deg, #000 49%, transparent 78%);
+  filter: brightness(1.24) saturate(1.1) drop-shadow(0 3px 7px #0008) !important;
+}
+@media (min-width: 761px) {
+  body .holiday-snow-toggle { right: clamp(98px, 11vw, 165px); }
+}
+@media (max-width: 760px) {
+  body .holiday-frame { display: block !important; --side-branch-height: 68px; }
+  body .holiday-frame .holiday-corner.tl,
+  body .holiday-frame .holiday-corner.tr { width: 40px !important; }
+  body .holiday-frame .holiday-side-branch { width: 41px; right: -14px; opacity: .8; }
+  html body .holiday-frame .holiday-corner.br { width: 64px !important; bottom: 58px; }
+  html body .holiday-frame .holiday-corner.bl { bottom: 58px; }
+}
